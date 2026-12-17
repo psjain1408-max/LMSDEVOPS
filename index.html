@@ -722,7 +722,7 @@
       const folder = document.getElementById("folderPath").value.trim();
       const text =
         'Open a terminal in the folder ' + folder + '. Run these steps in order, confirming success after each one and showing me the full error message if any step fails: 1) git init (skip if already a git repository) 2) git add . 3) git commit -m "Initial commit" 4) git branch -M main 5) git remote add origin https://github.com/' +
-        username + '/' + repo + '.git (skip if origin already exists) 6) git push -u origin main. Then tell me to go to the repository\'s Settings > Pages on GitHub, set Source to \'Deploy from a branch\', Branch to \'main\' with folder \'/(root)\', and save.';
+        username + '/' + repo + '.git (skip if origin already exists) 6) git push -u origin main. Then tell me to go to the repository\'s Settings > Pages on GitHub, set Source to \'Deploy from a branch\', Branch to \'main\' with folder \'/ (root)\', and save.';
       copyText(text, document.getElementById("deployCopied"));
     });
 
